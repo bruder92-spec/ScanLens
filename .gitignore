@@ -3,6 +3,9 @@ build/
 Distr/
 vcpkg_installed/
 
+# Tessdata models (large binary files, ~250 MB — download separately)
+models/tessdata/*.traineddata
+
 # IDE
 .vs/
 .vscode/
