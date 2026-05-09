@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="lensGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1e90ff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0055cc;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="handleGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2aa0ff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#004ab0;stop-opacity:1" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#00000040"/>
+    </filter>
+  </defs>
+
+  <!-- Handle -->
+  <rect x="158" y="162" width="22" height="70" rx="11" ry="11"
+        transform="rotate(45 169 197)"
+        fill="url(#handleGrad)" filter="url(#shadow)"/>
+
+  <!-- Lens ring -->
+  <circle cx="108" cy="108" r="82" fill="none"
+          stroke="url(#lensGrad)" stroke-width="22"
+          filter="url(#shadow)"/>
+
+  <!-- Lens fill -->
+  <circle cx="108" cy="108" r="71" fill="#0a1628" opacity="0.92"/>
+
+  <!-- Highlight glare -->
+  <ellipse cx="82" cy="76" rx="22" ry="13"
+           fill="white" opacity="0.10" transform="rotate(-30 82 76)"/>
+
+  <!-- Text lines (document metaphor) -->
+  <rect x="68" y="84" width="80" height="8" rx="4" fill="#4da6ff" opacity="0.55"/>
+  <rect x="68" y="100" width="80" height="8" rx="4" fill="#4da6ff" opacity="0.55"/>
+  <rect x="68" y="116" width="80" height="8" rx="4" fill="#4da6ff" opacity="0.55"/>
+
+  <!-- Letter А (Cyrillic) centered, bold -->
+  <text x="108" y="150" text-anchor="middle"
+        font-family="Georgia, serif" font-size="82" font-weight="700"
+        fill="white" opacity="0.95">А</text>
+</svg>

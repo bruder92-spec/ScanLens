@@ -1,0 +1,30 @@
+# Build output
+build/
+Distr/
+vcpkg_installed/
+
+# IDE
+.vs/
+.vscode/
+*.user
+*.suo
+.idea/
+cmake-build-*/
+
+# Qt
+*.pro.user
+
+# Python scripts (icon generation utility)
+assets/make_icon.py
+assets/icon_preview.png
+
+# Backups
+*.zip
+
+# Internal dev notes
+README_CLAUDE_CODE.md
+
+# OS
+Thumbs.db
+.DS_Store
+desktop.ini
